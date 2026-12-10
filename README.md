@@ -1,18 +1,16 @@
 This is a README for my BIOL589/FinalProject Script I have developed for this class. It has code needed to rewrite fasta files and BLASTP agaisnt your own reference database. 
 
-Purpose: This code is to transform a preexisting transctiptome file into a new FASTA that can then be blasted for genes of interest. This script should be relatively interchangeable with any files, with the intent of rewriting a file with only relevant information. 
+Purpose: This code is to transform a preexisting transctiptome file into a new FASTA that can then be blasted for genes of interest. This script should be relatively interchangeable with any files, with the intent of rewriting a file with only relevant information. The files used in my code have not been attached as they are very large and could not be uploaded to GitHub. 
 
+Setup: To run this script, you need to make sure to install a conda environment becuase it is a Python script. Once loaded, it is important to also import the csv modules into the current environment you're working in to use the csv reader and writer commands. 
 
+Input: The input file I used was a transcriptome file in txt format and I parsd out the columns needed for my output. The script should be interchangeable with any file type that is tab delimited or in csv format. 
 
+Usage: The best thing I can reccomend for this script is to run a dummy file while you are troubleshooting. My original input file was 804Mb and it made it impossible to print any lines to screen without crashing my kernal. I made a "short" file that only had the forst 10 lines of my original, and used that to work my way through my code. I then went back and re ran it all with my actual input and putput files and was able to get it to work. 
 
+Output: The final output for this code should be a smaller file that contains only the data needed. In my case, it has the three columns of data that I needed, which I cna know use in BLAST much easier. It helpd reduce the noise of extra data and make it smaller and easier to store. I wrote my outputs as FASTA files, but any format would work depending on the goal. 
 
-Purpose: What is this code for?  
-Setup: List any prerequisites, install steps, and/or configuration steps (modules to load)
-Input: Describe the starting input files. 
-Usage: Include example commands and/or screenshots showing how the scripts are meant to be used and in what order. 
-Output: Describe the final output files.
-Tips
-
+Tips: Make sure to be mindful of the csv reader and writer! It is helpful but can be tricky if not set up properly. 
 Make your README easy for a stranger to read and understand (minimize jargon). 
 Use markdown headings, code blocks, and lists to make the README easy to scan. Make sure your markdown renders correctly on GitHub.
 Use comment lines within scripts to provide clarity and guidance for a new user (or for future you).
