@@ -8,7 +8,16 @@ This code is to transform a preexisting transctiptome file into a new FASTA that
 ### Setup
 To run this script, you need to make sure to install a conda environment becuase it is a Python script. Once loaded, it is important to also import the csv modules into the current environment you're working in to use the csv reader and writer commands. 
 
-module load
+``` module load blast_wise
+with open ("final_annotated_short.txt") as file, open ("query_peptide.fa", "w") as fileout:
+    reader = list(csv.DictReader(file, delimiter="\t"))
+    writer = csv.writer(fileout, delimiter="\t")
+    writer.writerow(["gene_id", "transcript_id", "peptide"])
+    for line in reader:
+        query_lines = line["#gene_id"], line["transcript_id"], line["peptide"]
+        #print(query_lines)
+        writer.writerow(query_lines)
+```
 
 ### Input
 The input file I used was a transcriptome file in txt format and I parsd out the columns needed for my output. The script should be interchangeable with any file type that is tab delimited or in csv format. 
