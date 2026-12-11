@@ -20,6 +20,4 @@ The best thing I can reccomend for this script is to run a dummy file while you 
 The final output for this code should be a smaller file that contains only the data needed. In my case, it has the three columns of data that I needed, which I cna know use in BLAST much easier. It helpd reduce the noise of extra data and make it smaller and easier to store. I wrote my outputs as FASTA files, but any format would work depending on the goal. 
 
 Tips: Make sure to be mindful of the csv reader and writer! It is helpful but can be tricky if not set up properly. 
-Make your README easy for a stranger to read and understand (minimize jargon). 
-Use markdown headings, code blocks, and lists to make the README easy to scan. Make sure your markdown renders correctly on GitHub.
-Use comment lines within scripts to provide clarity and guidance for a new user (or for future you).
+
