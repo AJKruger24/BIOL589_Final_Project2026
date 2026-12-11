@@ -1,3 +1,5 @@
+# Taurine related genes in *Mytilus californianus*. 
+
 This is a README for my BIOL589/FinalProject Script I have developed for this class. It has code needed to rewrite fasta files and BLASTP agaisnt your own reference database. 
 
 Purpose: This code is to transform a preexisting transctiptome file into a new FASTA that can then be blasted for genes of interest. This script should be relatively interchangeable with any files, with the intent of rewriting a file with only relevant information. The files used in my code have not been attached as they are very large and could not be uploaded to GitHub. 
